@@ -26,4 +26,6 @@ jobs:
         run: npm ci
 
       - name: Build Portfolio
+        env:
+          CONTACT_FORM_KEY: ${{ secrets.CONTACT_FORM_KEY }}
         run: npm run build
