@@ -26,4 +26,4 @@ jobs:
         run: npm ci
 
       - name: Build Portfolio
-        run: npm run build-error
+        run: npm run build
